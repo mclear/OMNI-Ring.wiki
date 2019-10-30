@@ -12,6 +12,7 @@ Following any of these guides is done at your own risk!
 Check the pages in this wiki, or click the direct links below.
 
 [Getting Started](https://github.com/mclear/OMNI-Ring/wiki/Getting-started)
+
 [Open PGP Guide](https://github.com/mclear/OMNI-Ring/wiki/Guide---OpenPGP)
 
 
