@@ -48,6 +48,8 @@ PS C:\Users\LM>
 Great, now we have verified that ant is working from command line.
 
 
+---
+
 ## **Next Steps:**
 
-[Building an example project](https://github.com/mclear/OMNI-Ring/wiki/Building-example-project)
+>> [Building an example project](https://github.com/mclear/OMNI-Ring/wiki/Building-example-project)

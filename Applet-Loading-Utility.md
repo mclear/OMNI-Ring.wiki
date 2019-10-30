@@ -28,6 +28,8 @@ On Windows (PowerShell):
 **Note: For consistency throughout the tutorial, all GlobalPlatformPro commands will be written in Linux style. For running the commands on Windows please replace 'java -jar gp.jar' with './gp.exe'. **
 
 
+---
+
 ## Done
 
 This concludes the quick start tutorial on how to set up basic toolchain, build an applet from source and how to load it on a ring.

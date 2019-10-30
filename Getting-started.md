@@ -35,6 +35,8 @@ This tutorial shows you how to:
 * GlobalPlatform 2.2.1
 
 
+---
+
 ## **Next Steps:**
 
-[Setting up Javacard Toolchain](https://github.com/mclear/OMNI-Ring/wiki/Setting-up-Javacard-Toolchain)
+>> [Setting up Javacard Toolchain](https://github.com/mclear/OMNI-Ring/wiki/Setting-up-Javacard-Toolchain)
