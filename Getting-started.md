@@ -29,7 +29,7 @@ This tutorial shows you how to:
 
 
 
-# Development API targets
+**Development API targets**
 
 * JavaCard 3.0.1
 * GlobalPlatform 2.2.1
