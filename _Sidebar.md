@@ -2,4 +2,4 @@
 * [Getting Started](https://github.com/mclear/OMNI-Ring/wiki/Getting-started)
   * [Toolchain Setup](https://github.com/mclear/OMNI-Ring/wiki/Setting-up-Javacard-Toolchain)
   * [Building example project](https://github.com/mclear/OMNI-Ring/wiki/Building-example-project)
-  * [Applet Loading Utility](https://github.com/mclear/OMNI-Ring/wiki/Applet-Loading-Utility)
+  * [Loading Applet on ring](https://github.com/mclear/OMNI-Ring/wiki/Applet-Loading-Utility)
