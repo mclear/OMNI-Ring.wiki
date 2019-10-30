@@ -33,3 +33,8 @@ This tutorial shows you how to:
 
 * JavaCard 3.0.1
 * GlobalPlatform 2.2.1
+
+
+```
+Next: [Setting up Javacard Toolchain](https://github.com/mclear/OMNI-Ring/wiki/Setting-up-Javacard-Toolchain)
+```
