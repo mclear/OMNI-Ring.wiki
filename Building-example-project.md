@@ -176,4 +176,4 @@ Lines 8-9 are the ones we are interested in.
 
 ## **Next Steps:**
 
->> [Loading your Applet onto your OMNI Ring](https://github.com/mclear/OMNI-Ring/wiki/Applet-Loading-Utility)
+* [Loading your Applet onto your OMNI Ring](https://github.com/mclear/OMNI-Ring/wiki/Applet-Loading-Utility)
