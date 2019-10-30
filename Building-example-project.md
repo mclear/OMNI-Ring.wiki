@@ -172,6 +172,6 @@ Lines 8-9 are the ones we are interested in.
 **Note: If you are getting 6D 00 or 6E 00 error response then try removing a ring for few seconds and put it back on the reader.**
 
 
-```
-Next: [Loading your Applet onto your OMNI Ring](https://github.com/mclear/OMNI-Ring/wiki/Applet-Loading-Utility)
-```
+**Next Steps:**
+
+[Loading your Applet onto your OMNI Ring](https://github.com/mclear/OMNI-Ring/wiki/Applet-Loading-Utility)
