@@ -66,4 +66,4 @@ To double-confirm successful build, check that the MyApplet.cap exists in projec
 
 ## **Next Steps:**
 
-* [Loading your Applet onto your OMNI Ring](https://github.com/mclear/OMNI-Ring/wiki/Applet-Loading-Utility)
+* [Loading your Applet onto your OMNI Ring](https://github.com/mclear/OMNI-Ring/wiki/Loading-an-Applet-on-your-ring)
