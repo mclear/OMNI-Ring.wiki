@@ -11,7 +11,6 @@ Following any of these guides is done at your own risk!
 
 Check the pages in this wiki, or click the direct links below.
 
-* [Home](https://github.com/mclear/OMNI-Ring/wiki)
 * Getting Started
   * [Introduction](https://github.com/mclear/OMNI-Ring/wiki/Getting-started)
   * [Toolchain Setup](https://github.com/mclear/OMNI-Ring/wiki/Setting-up-Javacard-Toolchain)
