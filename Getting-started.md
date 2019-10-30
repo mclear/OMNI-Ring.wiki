@@ -8,7 +8,7 @@ This tutorial shows you how to:
 
 1. set up JavaCard toolchain on Ubuntu
 2. build example applet package
-3. load example applet on an NFC Developer Edition ring
+3. load example applet on an [NFC Ring OMNI](https://store.nfcring.com/products/omni) Developer Edition ring
 
 
 
