@@ -1,1 +1,35 @@
- 
+ # Introduction
+
+This tutorial is aimed at developers who are familiar with Java and it might not be suitable for total beginners.
+
+NFC Ring will not be held responsible if you brick your device by using bad commands or wrong keys. You have been warned!
+
+This tutorial shows you how to:
+
+1. set up JavaCard toolchain on Ubuntu
+2. build example applet package
+3. load example applet on an NFC Developer Edition ring
+
+
+
+**Required skills:**
+
+- Java
+- Command line (PS/bash)
+- git
+
+
+
+**Required equipment:**
+
+* Computer with Windows 10 or Ubuntu 18.04.2 LTS.
+* PCSC compatible NFC reader.
+  * For creating this guide we used ACS ACR 122U.
+* A Developer Edition ring from NFCRing. If you don't have it, you can order from nfcring.com.
+
+
+
+# Development API targets
+
+* JavaCard 3.0.1
+* GlobalPlatform 2.2.1
