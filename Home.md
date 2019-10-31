@@ -1,6 +1,6 @@
 # Welcome to the NFC Ring OMNI wiki!
 
-This Wiki is intended as a repository for some guides and example code to test and play with your new [NFC Ring OMNI](https://store.nfcring.com/products/omni) ring.
+This Wiki is intended as a repository for some guides and example code to test and play with your new [NFC Ring OMNI Ring](https://store.nfcring.com/products/omni).
 
 This ring is aimed squarely at hackers/developers/tinkerers and is not intended for use by anyone who isn't very tech minded.
 
