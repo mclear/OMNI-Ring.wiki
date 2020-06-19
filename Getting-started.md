@@ -24,7 +24,7 @@ This tutorial shows you how to:
 
 * Computer with Windows 10 or Ubuntu 18.04.2 LTS.
 * PCSC compatible NFC reader.
-  * For creating this guide we used ACS ACR 122U.
+  * Do not use ACS ACR 122U reader as it can brick the ring.
 * An [NFC Ring OMNI](https://store.nfcring.com/products/omni) ring from NFC Ring®. If you don't have one, you can order from the [NFC Ring Store](https://store.nfcring.com/products/omni).
 
 
