@@ -17,7 +17,7 @@ NFC Ring / McLear Ltd can not be held liable for lost rings, malfunctioning appl
 * Ubuntu 18.04 or similar
 * Java compiler
 * Ant
-* NFC reader (such as ACR122U from ACS)
+* NFC reader (NOT an ACR122U)
 * GPro (download it from www.github.com/MartinPaljak/GlobalPlatformPro)
 * Kleopatra or alternative software that offers OpenPGP card support
 
